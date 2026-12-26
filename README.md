@@ -1,0 +1,1 @@
+Queries a sqlite database storing docker layer digests alongside RSS feed items, streaming line-buffered deduplicated rows to stdout as TSV.
